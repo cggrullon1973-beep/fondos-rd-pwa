@@ -10,7 +10,7 @@
   "minimo_num": 90000,
   "pago": "Mensual",
   "moneda": "Pesos (RD$)",
-  "fecha": "2026-12-08"
+  "fecha": "2026-12-09"
  },
  {
   "id": "alpha-fwd",
@@ -23,7 +23,20 @@
   "minimo_num": 90000,
   "pago": "A vencimiento",
   "moneda": "Pesos (RD$)",
-  "fecha": "2026-12-08"
+  "fecha": "2026-12-09"
+ },
+ {
+  "id": "jmmb-sure-investor-pesos",
+  "puesto": "JMMB Puesto de Bolsa",
+  "producto": "Sure Investor  Pesos",
+  "tipo": "SBB",
+  "rent": 7.8,
+  "plazo": "120 días",
+  "minimo": "RD$700,000",
+  "minimo_num": 700000,
+  "pago": "A vencimiento",
+  "moneda": "Pesos (RD$)",
+  "fecha": "2026-12-09"
  },
  {
   "id": "cci-sbb",
@@ -36,7 +49,7 @@
   "minimo_num": 500000,
   "pago": "A vencimiento",
   "moneda": "Pesos (RD$)",
-  "fecha": "2026-12-08"
+  "fecha": "2026-12-09"
  },
  {
   "id": "united-sbb",
@@ -49,33 +62,7 @@
   "minimo_num": 50000,
   "pago": "A vencimiento",
   "moneda": "Pesos (RD$)",
-  "fecha": "2026-12-08"
- },
- {
-  "id": "jmmb-sure-investor-pesos",
-  "puesto": "JMMB Puesto de Bolsa",
-  "producto": "Sure Investor  Pesos",
-  "tipo": "SBB",
-  "rent": null,
-  "plazo": "No disponible",
-  "minimo": "RD$10,000",
-  "minimo_num": 10000,
-  "pago": "A vencimiento",
-  "moneda": "Pesos (RD$)",
-  "fecha": "2026-12-08"
- },
- {
-  "id": "jmmb-super-investor",
-  "puesto": "JMMB Puesto de Bolsa",
-  "producto": "Super Investor",
-  "tipo": "SBB",
-  "rent": null,
-  "plazo": "No disponible",
-  "minimo": "RD$10,000",
-  "minimo_num": 10000,
-  "pago": "A vencimiento",
-  "moneda": "Pesos (RD$)",
-  "fecha": "2026-12-08"
+  "fecha": "2026-12-09"
  },
  {
   "id": "parval-sbb",
@@ -88,7 +75,7 @@
   "minimo_num": 10000,
   "pago": "A vencimiento",
   "moneda": "Pesos (RD$)",
-  "fecha": "2026-12-08"
+  "fecha": "2026-12-09"
  },
  {
   "id": "parval-mutuo",
@@ -101,7 +88,7 @@
   "minimo_num": 10000,
   "pago": "A vencimiento",
   "moneda": "Pesos (RD$)",
-  "fecha": "2026-12-08"
+  "fecha": "2026-12-09"
  },
  {
   "id": "united-mutuo",
@@ -114,7 +101,7 @@
   "minimo_num": 50000,
   "pago": "A vencimiento",
   "moneda": "Pesos (RD$)",
-  "fecha": "2026-12-08"
+  "fecha": "2026-12-09"
  },
  {
   "id": "alpha-plus",
@@ -127,7 +114,7 @@
   "minimo_num": 90000,
   "pago": "A vencimiento",
   "moneda": "Pesos (RD$)",
-  "fecha": "2026-12-08"
+  "fecha": "2026-12-09"
  },
  {
   "id": "alpha-flex",
@@ -140,7 +127,20 @@
   "minimo_num": 90000,
   "pago": "Mensual",
   "moneda": "Pesos (RD$)",
-  "fecha": "2026-12-08"
+  "fecha": "2026-12-09"
+ },
+ {
+  "id": "jmmb-super-investor-pesos",
+  "puesto": "JMMB Puesto de Bolsa",
+  "producto": "Super Investor Pesos",
+  "tipo": "SBB con Mutuo",
+  "rent": 8.35,
+  "plazo": "120 días",
+  "minimo": "RD$700,000",
+  "minimo_num": 700000,
+  "pago": "A vencimiento",
+  "moneda": "Pesos (RD$)",
+  "fecha": "2026-12-09"
  },
  {
   "id": "cci-mutuo",
@@ -153,7 +153,7 @@
   "minimo_num": 500000,
   "pago": "A vencimiento",
   "moneda": "Pesos (RD$)",
-  "fecha": "2026-12-08"
+  "fecha": "2026-12-09"
  },
  {
   "id": "santa-cruz-flexi",
@@ -166,6 +166,6 @@
   "minimo_num": 100000,
   "pago": "A vencimiento",
   "moneda": "Pesos (RD$)",
-  "fecha": "2026-12-08"
+  "fecha": "2026-12-09"
  }
 ]
