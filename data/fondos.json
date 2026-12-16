@@ -103,19 +103,8 @@
   "fondo": "El Bohío",
   "afi": "AFI Reservas",
   "tipo": "Abierto",
-  "rent": 7.33,
+  "rent": 7.35,
   "permanencia": "90 días",
-  "aporte": "RD$10,000",
-  "riesgo": "—",
-  "fecha": "2026-12-16"
- },
- {
-  "id": "reservas-larimar",
-  "fondo": "Larimar",
-  "afi": "AFI Reservas",
-  "tipo": "Abierto",
-  "rent": 7.21,
-  "permanencia": "360 días",
   "aporte": "RD$10,000",
   "riesgo": "—",
   "fecha": "2026-12-16"
@@ -129,6 +118,17 @@
   "permanencia": "1 día",
   "aporte": "RD$10,000",
   "riesgo": "AA-fa",
+  "fecha": "2026-12-16"
+ },
+ {
+  "id": "reservas-larimar",
+  "fondo": "Larimar",
+  "afi": "AFI Reservas",
+  "tipo": "Abierto",
+  "rent": 7.14,
+  "permanencia": "360 días",
+  "aporte": "RD$10,000",
+  "riesgo": "—",
   "fecha": "2026-12-16"
  },
  {
@@ -180,7 +180,7 @@
   "fondo": "Inmobiliario Reservas II",
   "afi": "AFI Reservas",
   "tipo": "Cerrado",
-  "rent": 8.47,
+  "rent": 8.48,
   "permanencia": "Se negocia en bolsa",
   "aporte": "1 cuota",
   "riesgo": "—",
